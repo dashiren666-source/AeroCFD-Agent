@@ -1,0 +1,42 @@
+{
+  "project": "AeroCFD-Agent",
+  "version": "0.1.0",
+  "agents": [
+    {
+      "name": "Planner Agent",
+      "role": "Decompose CFD tasks into executable Star-CCM+ workflows",
+      "inputs": ["task_document", "screenshots", "user_goal"],
+      "outputs": ["workflow_plan", "checklist"]
+    },
+    {
+      "name": "CFD Expert Agent",
+      "role": "Provide physical model and boundary condition recommendations",
+      "inputs": ["case_description", "flow_conditions"],
+      "outputs": ["physics_setup", "convergence_criteria"]
+    },
+    {
+      "name": "Mesh Strategy Agent",
+      "role": "Recommend mesh controls and refinement zones",
+      "inputs": ["geometry", "domain", "target_accuracy"],
+      "outputs": ["mesh_table", "quality_checklist"]
+    },
+    {
+      "name": "Macro Coder Agent",
+      "role": "Generate Star-CCM+ Java Macro and Field Function templates",
+      "inputs": ["workflow_plan", "simulation_tree_names"],
+      "outputs": ["java_macro", "field_functions"]
+    },
+    {
+      "name": "Verifier Agent",
+      "role": "Check convergence and physical reasonableness",
+      "inputs": ["residual_plot", "force_coefficients", "contours", "cp_curve"],
+      "outputs": ["verification_report", "correction_suggestions"]
+    },
+    {
+      "name": "Report Writer Agent",
+      "role": "Generate CFD report and PPT content",
+      "inputs": ["workflow", "results", "verification_report"],
+      "outputs": ["technical_report", "ppt_script"]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+<svg width="1200" height="680" viewBox="0 0 1200 680" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="680" fill="#f7f3ea"/>
+  <text x="600" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#111">AeroCFD-Agent Architecture</text>
+  <text x="600" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#555">AI-driven CFD workflow agent for Star-CCM+ automation and aerodynamic simulation</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#222" />
+    </marker>
+    <style>
+      .box { fill: #fffdf8; stroke: #111; stroke-width: 2; rx: 18; }
+      .agent { fill: #f1e6cf; stroke: #111; stroke-width: 2; rx: 18; }
+      .title { font-family: Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #111; }
+      .body { font-family: Arial, sans-serif; font-size: 14px; fill: #333; }
+      .arrow { stroke: #222; stroke-width: 2.2; marker-end: url(#arrow); fill: none; }
+    </style>
+  </defs>
+
+  <rect x="60" y="150" width="250" height="160" class="box"/>
+  <text x="185" y="185" text-anchor="middle" class="title">Inputs</text>
+  <text x="90" y="220" class="body">• Task document</text>
+  <text x="90" y="245" class="body">• Star-CCM+ screenshots</text>
+  <text x="90" y="270" class="body">• Mesh parameters</text>
+  <text x="90" y="295" class="body">• Result figures</text>
+
+  <rect x="390" y="130" width="180" height="90" class="agent"/>
+  <text x="480" y="165" text-anchor="middle" class="title">Planner</text>
+  <text x="480" y="192" text-anchor="middle" class="body">Task decomposition</text>
+
+  <rect x="630" y="130" width="200" height="90" class="agent"/>
+  <text x="730" y="165" text-anchor="middle" class="title">CFD Expert</text>
+  <text x="730" y="192" text-anchor="middle" class="body">Physics & BCs</text>
+
+  <rect x="390" y="280" width="180" height="90" class="agent"/>
+  <text x="480" y="315" text-anchor="middle" class="title">Mesh Strategy</text>
+  <text x="480" y="342" text-anchor="middle" class="body">Refinement design</text>
+
+  <rect x="630" y="280" width="200" height="90" class="agent"/>
+  <text x="730" y="315" text-anchor="middle" class="title">Macro Coder</text>
+  <text x="730" y="342" text-anchor="middle" class="body">Java Macro & FF</text>
+
+  <rect x="390" y="430" width="180" height="90" class="agent"/>
+  <text x="480" y="465" text-anchor="middle" class="title">Verifier</text>
+  <text x="480" y="492" text-anchor="middle" class="body">Convergence checks</text>
+
+  <rect x="630" y="430" width="200" height="90" class="agent"/>
+  <text x="730" y="465" text-anchor="middle" class="title">Report Writer</text>
+  <text x="730" y="492" text-anchor="middle" class="body">Report & PPT</text>
+
+  <rect x="910" y="190" width="230" height="250" class="box"/>
+  <text x="1025" y="225" text-anchor="middle" class="title">Outputs</text>
+  <text x="940" y="260" class="body">• Star-CCM+ workflow</text>
+  <text x="940" y="285" class="body">• Java Macro template</text>
+  <text x="940" y="310" class="body">• Field Functions</text>
+  <text x="940" y="335" class="body">• CFD verification</text>
+  <text x="940" y="360" class="body">• Result interpretation</text>
+  <text x="940" y="385" class="body">• Technical report</text>
+  <text x="940" y="410" class="body">• PPT content</text>
+
+  <path d="M310 230 C340 230 350 175 390 175" class="arrow"/>
+  <path d="M570 175 L630 175" class="arrow"/>
+  <path d="M570 325 L630 325" class="arrow"/>
+  <path d="M830 175 C870 175 870 240 910 240" class="arrow"/>
+  <path d="M830 325 C870 325 870 315 910 315" class="arrow"/>
+  <path d="M830 475 C870 475 870 390 910 390" class="arrow"/>
+  <path d="M480 220 L480 280" class="arrow"/>
+  <path d="M730 220 L730 280" class="arrow"/>
+  <path d="M480 370 L480 430" class="arrow"/>
+  <path d="M730 370 L730 430" class="arrow"/>
+
+  <text x="600" y="610" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#555">Baseline: NACA0012 0° → RANS comparison → Star-CCM+ automation → CFD report generation</text>
+</svg>

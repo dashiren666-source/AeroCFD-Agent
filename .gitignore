@@ -1,0 +1,25 @@
+# Star-CCM+ large binary files
+*.sim
+*.sim~
+*.cas
+*.dat
+*.trn
+*.nas
+*.stl
+*.iges
+*.step
+*.x_t
+
+# Python
+__pycache__/
+*.pyc
+.env
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary results
+results/raw/
+logs/

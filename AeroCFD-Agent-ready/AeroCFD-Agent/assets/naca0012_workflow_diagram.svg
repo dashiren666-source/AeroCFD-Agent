@@ -1,0 +1,74 @@
+<svg width="1200" height="520" viewBox="0 0 1200 520" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="520" fill="#f7f3ea"/>
+  <text x="600" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#111">NACA0012 0° CFD Workflow</text>
+
+  <defs>
+    <marker id="arrow2" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#222" />
+    </marker>
+    <style>
+      .step { fill: #fffdf8; stroke: #111; stroke-width: 2; rx: 16; }
+      .num { font-family: Arial, sans-serif; font-size: 24px; font-weight: 700; fill: #111; }
+      .title { font-family: Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #111; }
+      .body { font-family: Arial, sans-serif; font-size: 13px; fill: #444; }
+      .arrow { stroke: #222; stroke-width: 2; marker-end: url(#arrow2); fill: none; }
+    </style>
+  </defs>
+
+  <g transform="translate(55,120)">
+    <rect class="step" width="150" height="120"/>
+    <text x="20" y="35" class="num">01</text>
+    <text x="75" y="65" text-anchor="middle" class="title">Domain</text>
+    <text x="75" y="92" text-anchor="middle" class="body">10c / 20c / 10c</text>
+  </g>
+  <path d="M210 180 L265 180" class="arrow"/>
+
+  <g transform="translate(270,120)">
+    <rect class="step" width="150" height="120"/>
+    <text x="20" y="35" class="num">02</text>
+    <text x="75" y="65" text-anchor="middle" class="title">Mesh</text>
+    <text x="75" y="92" text-anchor="middle" class="body">LE / TE / Wake</text>
+  </g>
+  <path d="M425 180 L480 180" class="arrow"/>
+
+  <g transform="translate(485,120)">
+    <rect class="step" width="150" height="120"/>
+    <text x="20" y="35" class="num">03</text>
+    <text x="75" y="65" text-anchor="middle" class="title">Physics</text>
+    <text x="75" y="92" text-anchor="middle" class="body">SST baseline</text>
+  </g>
+  <path d="M640 180 L695 180" class="arrow"/>
+
+  <g transform="translate(700,120)">
+    <rect class="step" width="150" height="120"/>
+    <text x="20" y="35" class="num">04</text>
+    <text x="75" y="65" text-anchor="middle" class="title">Solve</text>
+    <text x="75" y="92" text-anchor="middle" class="body">Residual + CL/CD</text>
+  </g>
+  <path d="M855 180 L910 180" class="arrow"/>
+
+  <g transform="translate(915,120)">
+    <rect class="step" width="220" height="120"/>
+    <text x="20" y="35" class="num">05</text>
+    <text x="110" y="65" text-anchor="middle" class="title">Post-process</text>
+    <text x="110" y="92" text-anchor="middle" class="body">Velocity / Pressure / Cp</text>
+  </g>
+
+  <g transform="translate(175,320)">
+    <rect class="step" width="230" height="100"/>
+    <text x="115" y="38" text-anchor="middle" class="title">Model Comparison</text>
+    <text x="115" y="68" text-anchor="middle" class="body">SST, S-A, k-ω, k-ε</text>
+  </g>
+  <g transform="translate(485,320)">
+    <rect class="step" width="230" height="100"/>
+    <text x="115" y="38" text-anchor="middle" class="title">Verification</text>
+    <text x="115" y="68" text-anchor="middle" class="body">CL≈0, symmetric Cp</text>
+  </g>
+  <g transform="translate(795,320)">
+    <rect class="step" width="230" height="100"/>
+    <text x="115" y="38" text-anchor="middle" class="title">Report & PPT</text>
+    <text x="115" y="68" text-anchor="middle" class="body">Engineering conclusion</text>
+  </g>
+  <path d="M405 370 L480 370" class="arrow"/>
+  <path d="M715 370 L790 370" class="arrow"/>
+</svg>

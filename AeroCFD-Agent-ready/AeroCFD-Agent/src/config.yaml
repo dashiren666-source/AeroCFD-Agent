@@ -1,0 +1,25 @@
+project: AeroCFD-Agent
+version: 0.1.0
+software:
+  primary: Star-CCM+
+  tested_version: "2510"
+case:
+  baseline: NACA0012_0deg
+  flow_type: external_airfoil_flow
+  turbulence_models:
+    - SST k-omega
+    - Spalart-Allmaras
+    - Standard k-omega
+    - Standard k-epsilon
+outputs:
+  scenes:
+    - mesh_scene
+    - velocity_contour
+    - pressure_contour
+    - cp_contour
+    - streamline
+  plots:
+    - residual_plot
+    - lift_coefficient_plot
+    - drag_coefficient_plot
+    - cp_x_over_c_plot
